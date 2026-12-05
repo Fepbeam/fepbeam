@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f7ff">
+<title>MINDSPACE — พื้นที่เติบโตของความคิด</title>
+<style>
+:root{--ink:#202b45;--muted:#74809a;--blue:#5878c7;--blue2:#eaf0ff;--purple:#8a70c8;--green:#4b9b78;--line:#e8ebf3;--bg:#f7f8fc;--white:#fff;--shadow:0 12px 35px rgba(42,58,100,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}button,input{font:inherit}button{cursor:pointer;border:0}.app{display:flex;min-height:100vh}.sidebar{width:245px;background:#fff;border-right:1px solid var(--line);padding:26px 17px;position:fixed;inset:0 auto 0 0;z-index:5;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:11px;padding:0 10px 28px}.brand-icon{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#718fe0,#a58bdb);display:grid;place-items:center;color:white;font-size:22px}.brand strong{font-size:18px;letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.5px}.nav-label{font-size:11px;color:#a0a8ba;padding:12px 12px 7px;letter-spacing:1px}.nav button{width:100%;padding:12px 13px;border-radius:12px;background:transparent;color:#69758e;text-align:left;margin:3px 0;display:flex;gap:12px;align-items:center;font-weight:600}.nav button:hover,.nav button.active{background:var(--blue2);color:#4969b7}.nav .ico{width:21px;text-align:center;font-size:17px}.sidebar-bottom{margin-top:auto;background:#f4f6ff;padding:15px;border-radius:15px;font-size:12px;color:#69758e}.sidebar-bottom b{display:block;color:#40578f;margin-bottom:5px}.main{margin-left:245px;width:calc(100% - 245px);padding:30px clamp(18px,4vw,55px) 55px;max-width:1500px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:27px}.welcome small{color:var(--muted)}.welcome h1{margin:3px 0;font-size:clamp(23px,3vw,31px);letter-spacing:-.7px}.profile{display:flex;align-items:center;gap:10px;background:white;border:1px solid var(--line);padding:8px 13px;border-radius:30px;font-size:13px}.avatar{width:31px;height:31px;border-radius:50%;background:#e8eefe;display:grid;place-items:center}.page{display:none}.page.active{display:block}.hero{background:linear-gradient(115deg,#e9efff,#f0eaff 60%,#e5f5ef);border-radius:24px;padding:clamp(22px,4vw,38px);display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;margin-bottom:24px}.hero h2{font-size:clamp(23px,3vw,34px);line-height:1.25;margin:8px 0 12px;max-width:560px}.hero p{color:#687593;max-width:520px;margin:0 0 20px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.5px;color:#6079bd}.hero-art{font-size:100px;filter:drop-shadow(0 10px 18px #8d9bd455);padding:0 25px}.btn{background:var(--blue);color:#fff;padding:11px 19px;border-radius:12px;font-weight:700;box-shadow:0 7px 15px #5878c733}.btn:hover{filter:brightness(.96);transform:translateY(-1px)}.btn.secondary{background:#eef2ff;color:#4f68a8;box-shadow:none}.section-head{display:flex;align-items:center;justify-content:space-between;margin:28px 0 14px}.section-head h3{margin:0;font-size:18px}.section-head span{font-size:12px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.tile,.panel,.activity{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 3px 14px rgba(42,58,100,.025)}.tile{transition:.2s;cursor:pointer}.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.tile-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:23px;margin-bottom:13px}.tile h4{margin:0 0 4px}.tile p{margin:0;color:var(--muted);font-size:12px}.blue{background:#eaf0ff}.lav{background:#f1eaff}.mint{background:#e6f5ed}.peach{background:#fff1e2}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{padding:17px 19px;background:white;border:1px solid var(--line);border-radius:16px}.stat strong{display:block;font-size:25px}.stat span{font-size:12px;color:var(--muted)}.activity-list{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.activity{display:flex;align-items:center;gap:14px}.activity .tile-icon{margin:0;flex-shrink:0}.activity p{font-size:12px;color:var(--muted);margin:2px 0}.activity button{margin-left:auto;white-space:nowrap}.progress-row{margin:15px 0}.progress-label{display:flex;justify-content:space-between;font-size:13px;margin-bottom:7px}.bar{height:9px;background:#edf0f6;border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,#6f8bd4,#9d8bd5);border-radius:20px}.content-title{margin:0 0 5px;font-size:27px}.sub{color:var(--muted);margin:0 0 23px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:17px}.chip{background:white;border:1px solid var(--line);padding:8px 14px;border-radius:30px;color:#69758e;font-size:12px}.chip.active{background:var(--blue2);color:#4c69b3;border-color:#dbe4ff}.activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.activity-card{background:white;border:1px solid var(--line);border-radius:18px;padding:18px}.activity-card .tile-icon{margin-bottom:12px}.activity-card p{font-size:12px;color:var(--muted);min-height:38px}.activity-card .meta{font-size:11px;color:#8993a8;margin:12px 0}.game-box{max-width:650px;margin:0 auto;background:white;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,36px);text-align:center;box-shadow:var(--shadow)}.game-box h2{margin:8px 0}.sequence{font-size:clamp(30px,6vw,48px);font-weight:800;letter-spacing:7px;background:#f4f6ff;border-radius:16px;padding:22px;margin:22px 0}.answers{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.answer{padding:13px;background:#f5f7fc;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-weight:700}.answer:hover{background:#eaf0ff;border-color:#cbd8fa}.feedback{padding:13px;border-radius:12px;background:#eef7f1;margin-top:16px;color:#397755}.timer{font-size:54px;font-weight:800;letter-spacing:2px;margin:15px}.timer-controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.field{padding:11px 13px;border:1px solid var(--line);border-radius:10px;width:100%;max-width:260px}.reflection{width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;padding:13px;font:inherit;resize:vertical}.coach{max-width:720px}.chat{background:#f3f5fb;padding:15px;border-radius:15px;margin:12px 0;max-width:85%;font-size:14px}.chat.user{margin-left:auto;background:#e7edff}.chat-input{display:flex;gap:8px;margin-top:15px}.chat-input input{flex:1;min-width:0;padding:12px;border:1px solid var(--line);border-radius:12px}.notice{font-size:12px;color:var(--muted);margin-top:12px}.mobile-nav{display:none}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.activity-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.sidebar{display:none}.main{margin:0;width:100%;padding:19px 15px 90px}.topbar{margin-bottom:18px}.profile .name{display:none}.hero-art{font-size:65px;padding:0}.hero{border-radius:18px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:21px}.activity-list{grid-template-columns:1fr}.activity-grid{grid-template-columns:1fr}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:10}.mobile-nav button{background:transparent;color:#78839a;font-size:10px;display:grid;gap:2px;justify-items:center}.mobile-nav button span{font-size:19px}.mobile-nav button.active{color:#5272c2}.section-head{margin-top:23px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon">✧</div><div><strong>MINDSPACE</strong><small>GROW YOUR MIND</small></div></div>
+  <div class="nav-label">เมนูหลัก</div>
+  <nav class="nav" id="sideNav">
+    <button class="active" data-page="home"><span class="ico">⌂</span>หน้าหลัก</button>
+    <button data-page="activities"><span class="ico">▦</span>กิจกรรมฝึกสมอง</button>
+    <button data-page="focus"><span class="ico">◷</span>ห้องฝึกสมาธิ</button>
+    <button data-page="creative"><span class="ico">✧</span>Creative Studio</button>
+    <button data-page="coach"><span class="ico">✺</span>AI Growth Coach</button>
+    <button data-page="progress"><span class="ico">▥</span>พัฒนาการของฉัน</button>
+  </nav>
+  <div class="sidebar-bottom"><b>พื้นที่ของคุณ 💜</b>ไม่จำเป็นต้องสมบูรณ์แบบ แค่ค่อย ๆ เติบโตในแบบของตัวเอง</div>
+</aside>
+<main class="main">
+  <header class="topbar"><div class="welcome"><small>วันใหม่ โอกาสใหม่ในการเติบโต</small><h1 id="greeting">สวัสดี ยินดีต้อนรับ 👋</h1></div><div class="profile"><div class="avatar">☺</div><span class="name">ผู้ใช้งาน MINDSPACE</span></div></header>
+
+  <section class="page active" id="home">
+    <div class="hero"><div><div class="eyebrow">A SPACE TO GROW YOUR MIND</div><h2>วันนี้อยากพัฒนาตัวเอง<br>ด้านไหนเป็นพิเศษ?</h2><p>ลองใช้เวลาเล็ก ๆ เพื่อฝึกความคิด สมาธิ และค้นพบความสามารถใหม่ ๆ ของตัวเอง</p><button class="btn" onclick="showPage('activities')">เริ่มกิจกรรมเลย →</button></div><div class="hero-art">🧠</div></div>
+    <div class="stats"><div class="stat"><strong id="totalDone">0</strong><span>กิจกรรมที่ทำสำเร็จ</span></div><div class="stat"><strong id="totalMinutes">0 นาที</strong><span>เวลาที่ใช้ฝึก</span></div><div class="stat"><strong id="streak">เริ่มต้นได้เลย</strong><span>การเดินทางของคุณ</span></div></div>
+    <div class="section-head"><h3>เลือกพื้นที่ที่อยากฝึก</h3><span>เลือกได้ตามความพร้อม</span></div>
+    <div class="grid">
+      <div class="tile" onclick="showPage('activities')"><div class="tile-icon blue">🧩</div><h4>Think & Logic</h4><p>ฝึกคิดวิเคราะห์และแก้ปัญหา</p></div>
+      <div class="tile" onclick="showPage('focus')"><div class="tile-icon lav">◷</div><h4>Focus Room</h4><p>ฝึกสมาธิและความจดจ่อ</p></div>
+      <div class="tile" onclick="showPage('activities')"><div class="tile-icon mint">🧠</div><h4>Memory Lab</h4><p>ฝึกความจำและการเชื่อมโยง</p></div>
+      <div class="tile" onclick="showPage('creative')"><div class="tile-icon peach">💡</div><h4>Creative Studio</h4><p>เปิดพื้นที่ให้จินตนาการ</p></div>
+    </div>
+    <div class="section-head"><h3>กิจกรรมแนะนำ</h3><span>เริ่มจากสิ่งเล็ก ๆ</span></div>
+    <div class="activity-list">
+      <div class="activity"><div class="tile-icon blue">🔢</div><div><b>Logic Challenge</b><p>ปริศนาฝึกเหตุผล · 5 นาที</p></div><button class="btn secondary" onclick="showPage('activities')">เล่น</button></div>
+      <div class="activity"><div class="tile-icon lav">🌿</div><div><b>Focus Session</b><p>ฝึกจดจ่อ · 5 นาที</p></div><button class="btn secondary" onclick="showPage('focus')">เริ่ม</button></div>
+    </div>
+  </section>
+
+  <section class="page" id="activities">
+    <h2 class="content-title">กิจกรรมฝึกสมอง</h2><p class="sub">เลือกกิจกรรมตามความสนใจและความพร้อมของคุณ</p>
+    <div class="filters"><button class="chip active" onclick="filterActivities('all',this)">ทั้งหมด</button><button class="chip" onclick="filterActivities('think',this)">คิดวิเคราะห์</button><button class="chip" onclick="filterActivities('memory',this)">ความจำ</button><button class="chip" onclick="filterActivities('learn',this)">การเรียนรู้</button></div>
+    <div class="activity-grid">
+      <div class="activity-card" data-category="think"><div class="tile-icon blue">🧩</div><b>Logic Challenge</b><p>ค้นหารูปแบบและใช้เหตุผลเพื่อหาคำตอบ</p><div class="meta">คิดวิเคราะห์ · 5 นาที</div><button class="btn" onclick="showPage('game')">เริ่มกิจกรรม</button></div>
+      <div class="activity-card" data-category="memory"><div class="tile-icon mint">🧠</div><b>Memory Practice</b><p>ฝึกจดจำลำดับตัวเลขและข้อมูล</p><div class="meta">ความจำ · 5 นาที</div><button class="btn secondary" onclick="memoryGame()">ทดลองฝึก</button></div>
+      <div class="activity-card" data-category="think"><div class="tile-icon lav">🔍</div><b>Pattern Finder</b><p>ฝึกสังเกตความสัมพันธ์ของสิ่งต่าง ๆ</p><div class="meta">การสังเกต · 5 นาที</div><button class="btn secondary" onclick="showPage('game')">เริ่มกิจกรรม</button></div>
+      <div class="activity-card" data-category="learn"><div class="tile-icon peach">📖</div><b>Read & Reflect</b><p>อ่านเรื่องสั้นและทบทวนสิ่งที่ได้เรียนรู้</p><div class="meta">การเรียนรู้ · 8 นาที</div><button class="btn secondary" onclick="showPage('creative')">เริ่มกิจกรรม</button></div>
+      <div class="activity-card" data-category="think"><div class="tile-icon blue">💭</div><b>What If?</b><p>ลองมองสถานการณ์จากมุมมองใหม่</p><div class="meta">คิดสร้างสรรค์ · 5 นาที</div><button class="btn secondary" onclick="showPage('creative')">เริ่มกิจกรรม</button></div>
+      <div class="activity-card" data-category="memory"><div class="tile-icon lav">🔗</div><b>Word Association</b><p>ฝึกเชื่อมโยงคำและความหมาย</p><div class="meta">ความจำ · 5 นาที</div><button class="btn secondary" onclick="memoryGame()">ทดลองฝึก</button></div>
+    </div>
+  </section>
+
+  <section class="page" id="game">
+    <div class="game-box"><div class="eyebrow">THINK FIRST · LOGIC CHALLENGE</div><h2>ลองหารูปแบบของตัวเลข</h2><p class="sub">ตัวเลขถัดไปควรเป็นอะไร?</p><div class="sequence">2 · 4 · 8 · 16 · ?</div><div class="answers"><button class="answer" onclick="checkAnswer(24)">24</button><button class="answer" onclick="checkAnswer(30)">30</button><button class="answer" onclick="checkAnswer(32)">32</button><button class="answer" onclick="checkAnswer(36)">36</button></div><div id="gameFeedback"></div><button class="btn secondary" style="margin-top:18px" onclick="showPage('activities')">กลับไปเลือกกิจกรรม</button></div>
+  </section>
+
+  <section class="page" id="focus">
+    <h2 class="content-title">Focus Room</h2><p class="sub">พื้นที่สงบสำหรับทำสิ่งหนึ่งอย่างด้วยความตั้งใจ</p>
+    <div class="game-box"><div class="tile-icon lav" style="margin:0 auto">🌿</div><h2>เวลาสำหรับตัวคุณ</h2><p class="sub">เลือกเวลาที่เหมาะกับความพร้อม ไม่ต้องรีบ</p><div class="timer" id="timer">05:00</div><div class="timer-controls"><button class="btn" id="timerStart" onclick="toggleTimer()">เริ่มฝึก</button><button class="btn secondary" onclick="resetTimer()">เริ่มใหม่</button></div><p class="notice" id="timerNote">ระหว่างนี้ลองจดจ่อกับลมหายใจหรือสิ่งที่กำลังทำ</p></div>
+  </section>
+
+  <section class="page" id="creative">
+    <h2 class="content-title">Creative Studio</h2><p class="sub">พื้นที่ทดลองความคิดโดยไม่ต้องกลัวคำตอบผิด</p>
+    <div class="panel"><div class="eyebrow">TODAY'S CREATIVE PROMPT</div><h2>ถ้าคุณสามารถออกแบบห้องเรียนในฝันได้ คุณจะเปลี่ยนอะไรบ้าง?</h2><p class="sub">ลองเขียนไอเดียอย่างน้อย 3 อย่าง ไม่จำเป็นต้องเป็นไปได้ในตอนนี้</p><textarea class="reflection" id="idea" placeholder="ไอเดียของฉันคือ..."></textarea><button class="btn" style="margin-top:12px" onclick="saveReflection()">บันทึกความคิด</button><div id="ideaFeedback"></div></div>
+    <div class="panel" style="margin-top:15px"><b>คำถามชวนคิดเพิ่มเติม</b><p class="sub" style="margin-bottom:0">มีวิธีแก้ปัญหาแบบอื่นอีกไหม? ถ้าทรัพยากรมีไม่จำกัด คุณจะสร้างอะไร? ความคิดนี้ช่วยใครได้บ้าง?</p></div>
+  </section>
+
+  <section class="page" id="coach">
+    <h2 class="content-title">AI Growth Coach</h2><p class="sub">ผู้ช่วยชวนคิดและแนะนำแนวทางการฝึก (ตัวอย่างจำลอง)</p>
+    <div class="panel coach"><div class="chat">สวัสดีครับ วันนี้อยากฝึกอะไรเป็นพิเศษ? ลองบอกความสนใจของคุณได้เลย</div><div id="chatMessages"></div><div class="chat-input"><input id="chatInput" placeholder="พิมพ์ข้อความของคุณ..." onkeydown="if(event.key==='Enter')sendChat()"><button class="btn" onclick="sendChat()">ส่ง</button></div><p class="notice">ต้นแบบนี้ใช้คำตอบอัตโนมัติแบบจำลอง ยังไม่ได้เชื่อมต่อ AI API จริง</p></div>
+  </section>
+
+  <section class="page" id="progress">
+    <h2 class="content-title">พัฒนาการของฉัน</h2><p class="sub">ติดตามสิ่งที่คุณได้ลงมือทำ ไม่ใช่เปรียบเทียบกับคนอื่น</p>
+    <div class="stats"><div class="stat"><strong id="progressDone">0</strong><span>กิจกรรมที่สำเร็จ</span></div><div class="stat"><strong id="progressMinutes">0</strong><span>นาทีที่ฝึก</span></div><div class="stat"><strong>∞</strong><span>โอกาสในการเรียนรู้</span></div></div>
+    <div class="panel" style="margin-top:16px"><h3>พื้นที่การฝึกของฉัน</h3><div class="progress-row"><div class="progress-label"><span>Think · คิดวิเคราะห์</span><span>เริ่มต้น</span></div><div class="bar"><span style="width:35%"></span></div></div><div class="progress-row"><div class="progress-label"><span>Focus · สมาธิ</span><span>เริ่มต้น</span></div><div class="bar"><span style="width:25%"></span></div></div><div class="progress-row"><div class="progress-label"><span>Memory · ความจำ</span><span>เริ่มต้น</span></div><div class="bar"><span style="width:40%"></span></div></div><div class="progress-row"><div class="progress-label"><span>Create · สร้างสรรค์</span><span>เริ่มต้น</span></div><div class="bar"><span style="width:50%"></span></div></div><p class="notice">แถบตัวอย่างเป็นข้อมูลจำลอง เมื่อเชื่อมต่อฐานข้อมูลจึงจะแสดงผลการฝึกจริง</p></div>
+    <div class="panel" style="margin-top:15px"><h3>บันทึกการเดินทาง</h3><p id="history" class="sub" style="margin:0">ยังไม่มีกิจกรรมที่บันทึกไว้ เริ่มกิจกรรมแรกของคุณได้เลย</p></div>
+  </section>
+</main>
+</div>
+<nav class="mobile-nav">
+  <button class="active" data-page="home"><span>⌂</span>หน้าหลัก</button><button data-page="activities"><span>▦</span>กิจกรรม</button><button data-page="focus"><span>◷</span>สมาธิ</button><button data-page="progress"><span>▥</span>พัฒนาการ</button><button data-page="coach"><span>✺</span>AI Coach</button>
+</nav>
+<script>
+const pages=[...document.querySelectorAll('.page')];
+function showPage(id){pages.forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+let done=0,minutes=0;function updateStats(){['totalDone','progressDone'].forEach(id=>document.getElementById(id).textContent=done);document.getElementById('totalMinutes').textContent=minutes+' นาที';document.getElementById('progressMinutes').textContent=minutes;document.getElementById('streak').textContent=done?'กำลังเติบโต':'เริ่มต้นได้เลย';}
+function recordActivity(label,min=5){done++;minutes+=min;updateStats();document.getElementById('history').textContent='ล่าสุด: '+label+' · บันทึกกิจกรรมสำเร็จแล้ว';}
+function checkAnswer(n){const f=document.getElementById('gameFeedback');if(n===32){f.innerHTML='<div class="feedback"><b>ถูกต้อง! 🎉</b><br>แต่ละจำนวนเพิ่มเป็น 2 เท่า ลองอธิบายเหตุผลด้วยตัวเองอีกครั้งนะ</div>';if(!f.dataset.saved){recordActivity('Logic Challenge',5);f.dataset.saved='1';}}else{f.innerHTML='<div class="feedback" style="background:#fff5e9;color:#94662d">ยังไม่ใช่ ลองสังเกตความสัมพันธ์ระหว่างตัวเลขแต่ละคู่ดูนะ</div>';}}
+let timerSeconds=300,timerInterval=null;function renderTimer(){let m=Math.floor(timerSeconds/60),s=timerSeconds%60;document.getElementById('timer').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');}
+function toggleTimer(){const b=document.getElementById('timerStart');if(timerInterval){clearInterval(timerInterval);timerInterval=null;b.textContent='ดำเนินต่อ';document.getElementById('timerNote').textContent='พักได้ตามต้องการ พร้อมแล้วค่อยเริ่มต่อ';}else{b.textContent='พักชั่วคราว';timerInterval=setInterval(()=>{if(timerSeconds>0){timerSeconds--;renderTimer();}else{clearInterval(timerInterval);timerInterval=null;b.textContent='เริ่มฝึกอีกครั้ง';document.getElementById('timerNote').textContent='จบช่วงฝึกแล้ว ขอบคุณที่ให้เวลากับตัวเอง';recordActivity('Focus Session',5);}},1000);}}
+function resetTimer(){clearInterval(timerInterval);timerInterval=null;timerSeconds=300;renderTimer();document.getElementById('timerStart').textContent='เริ่มฝึก';document.getElementById('timerNote').textContent='ระหว่างนี้ลองจดจ่อกับลมหายใจหรือสิ่งที่กำลังทำ';}
+function saveReflection(){const v=document.getElementById('idea').value.trim();if(!v){document.getElementById('ideaFeedback').textContent='ลองเขียนไอเดียก่อนบันทึกนะ';return;}document.getElementById('ideaFeedback').innerHTML='<div class="feedback">บันทึกความคิดของคุณแล้ว ขอบคุณที่แบ่งปันไอเดีย 🌱</div>';recordActivity('Creative Studio',5);}
+function sendChat(){const input=document.getElementById('chatInput'),v=input.value.trim();if(!v)return;const area=document.getElementById('chatMessages');const user=document.createElement('div');user.className='chat user';user.textContent=v;area.appendChild(user);const reply=document.createElement('div');reply.className='chat';reply.textContent='น่าสนใจนะ ลองเริ่มจากการแยกเรื่องนี้เป็นขั้นตอนเล็ก ๆ ก่อนก็ได้ คุณคิดว่าส่วนไหนที่อยากลองทำด้วยตัวเองเป็นอันดับแรก?';area.appendChild(reply);input.value='';}
+function filterActivities(cat,btn){document.querySelectorAll('.filters .chip').forEach(x=>x.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.activity-card').forEach(c=>c.style.display=cat==='all'||c.dataset.category===cat?'block':'none');}
+function memoryGame(){alert('กิจกรรมฝึกความจำจะเปิดให้ทดลองในเวอร์ชันถัดไป');}
+updateStats();
+</script>
+</body>
+</html>
